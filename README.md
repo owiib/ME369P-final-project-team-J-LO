@@ -11,7 +11,9 @@ Assuming you have all of that you are ready to go!
 - upload pump_controller.ino to your Arduino
 - open dispenser.py on you favorite IDE
 - make sure the PORT in dispenser.py is set to the right port for your Arduino
+
 --- setup complete ---
+
 - run dispenser.py (it will turn on the camera you are using and continue to run until a keyboard interrupt)
 - move your water bottle with the corresponding qr code attached into view of the camera
 - camera will detect it, then your IDE will give you a countdown to make sure you are ready with the dispenser hose
